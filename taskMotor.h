@@ -1,0 +1,9 @@
+void motorinit();
+void TaskMotor();
+void setSpeed();
+void forward();
+void backward();
+void turnLeft();
+void turnRight();
+void stopMove();
+void KeepMove();
